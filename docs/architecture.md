@@ -17,10 +17,10 @@
 ## Project Scaffolding Sequence
 
 1. Configure dependency management with uv.
-2. Create boilerplate Streamlit app with a button to test integration with scoring module.
-3. Build simple scoring module with an `embed()` function that returns an embedding generated with sentence-transformers.
-4. Deploy Streamlit app to Posit Connect Cloud.
-5. Add simple pytest to test testing functionality.
+2. Build simple scoring module with an `embed()` function that returns an embedding generated with sentence-transformers.
+3. Add simple pytest to test testing functionality.
+4. Create boilerplate Streamlit app with a button to test integration with scoring module.
+5. Deploy Streamlit app to Posit Connect Cloud.
 6. Add pre-commit hooks for `ruff` and `mypy`.
 7. Set up GitHub Actions workflow that runs tests on push/PR.
 8. Add CodeCov with `pytest-cov`.
