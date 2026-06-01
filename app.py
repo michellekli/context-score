@@ -1,5 +1,5 @@
 import streamlit as st
-from src.contextscore.scoring import embed
+from modules.scoring import embed
 
 st.set_page_config(page_title="ContextScore", layout="centered")
 st.title("ContextScore")
